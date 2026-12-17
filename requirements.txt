@@ -1,1 +1,1 @@
-gitpython
+GitPython>=3.2.1
